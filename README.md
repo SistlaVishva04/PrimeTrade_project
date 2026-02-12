@@ -73,7 +73,7 @@ Role enforcement is handled on the backend using dependency injection.
 ---
 
 ## 📂 Project Structure
-
+```
 project-root/
 │
 ├── backend/
@@ -96,7 +96,7 @@ project-root/
 │ └── package.json
 │
 └── README.md
-
+```
 
 ---
 
@@ -135,9 +135,6 @@ http://127.0.0.1:8000
 Swagger Docs:
 ```
 http://127.0.0.1:8000/docs
-```
-
-
 ```
 ## 💻 Frontend Setup
 **1️⃣ Install Dependencies**
@@ -256,7 +253,8 @@ GET /api/v1/users/
 
 ---
 ## 👨‍💻 Author
-```
+
 Vishnu Vamsi
-vishvasistla04@gmail.com
-```
+
+
+Email: vishvasistla04@gmail.com
